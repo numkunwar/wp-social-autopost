@@ -1,0 +1,21 @@
+name = "wp-social-autopost"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+# Runs once a day at 13:15 UTC. Change to suit your audience's time zone.
+[triggers]
+crons = ["15 13 * * *"]
+
+# Create the namespace first:  npx wrangler kv namespace create LOG
+# then paste the id it prints here.
+[[kv_namespaces]]
+binding = "LOG"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+[vars]
+PLATFORMS = "facebook,instagram,x"
+WINDOW_DAYS = "3"
+CTA_TEXT = "Read more:"
+IG_CTA_TEXT = "Link in bio"
+# HASHTAGS = "#MyBrand"
+# HASHTAG_RULES = '[{"match":"recipe|cooking","tags":["#Food"]}]'

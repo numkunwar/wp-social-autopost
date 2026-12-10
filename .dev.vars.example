@@ -1,0 +1,11 @@
+# Copy to .dev.vars for local testing with `npm run dev`. Never commit .dev.vars.
+ADMIN_KEY=change-me-to-a-long-random-string
+SITE_URL=https://example.com
+DRY_RUN=1
+FB_PAGE_ID=
+FB_PAGE_TOKEN=
+IG_USER_ID=
+X_API_KEY=
+X_API_SECRET=
+X_ACCESS_TOKEN=
+X_ACCESS_SECRET=

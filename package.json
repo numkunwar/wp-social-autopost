@@ -1,0 +1,16 @@
+{
+  "name": "wp-social-autopost",
+  "version": "1.0.0",
+  "description": "Share new WordPress articles to a Facebook Page, Instagram and X automatically, on a free Cloudflare Worker.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "dev": "wrangler dev --test-scheduled",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "engines": { "node": ">=20" }
+}
