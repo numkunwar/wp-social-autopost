@@ -4,6 +4,8 @@ Share every new WordPress article to a **Facebook Page**, **Instagram** and **X*
 
 Built for and used by [Eleven Nepal](https://elevennepal.com). Free to use for your own site under the MIT licence.
 
+**New to APIs? Start with the step-by-step [GUIDE.md](GUIDE.md).** It walks you through every click, from getting your keys to your first automatic post, with troubleshooting and an FAQ.
+
 ## What it does
 
 - Each day it reads your newest posts from `https://your-site/wp-json/wp/v2/posts`.
@@ -32,6 +34,8 @@ After setup, bookmark these links. Replace `KEY` with your `ADMIN_KEY`.
 Without the right key every address returns 404.
 
 ## Setup
+
+Short version below. For click-by-click detail, see [GUIDE.md](GUIDE.md).
 
 You need: a WordPress site with the REST API on (it is by default); a Facebook Page you admin, with an Instagram Professional account linked to it; an X account; and a free Cloudflare account.
 
